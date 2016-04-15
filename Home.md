@@ -72,9 +72,14 @@ Find u_h\in V_h, such that u_h=Q_j g on \partial\Omega, and for any v\in V_h,
 
     a(u_h,v)=(f,v_0).
 
+## Contact:
+
 If there is any questions regarding the code, please contact:
+
 Qilong Zhai, 
+
 Ruishu Wang,
+
 Lin Mu, mul1@ornl.gov
 
 
